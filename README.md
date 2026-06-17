@@ -2,7 +2,6 @@
 
 JobNova is an AI-assisted job search workspace built with Next.js, TypeScript, and InsForge. It helps candidates maintain a structured profile, discover relevant jobs, score roles against their background, research companies, and generate tailored resume material from one dashboard.
 
-> Attribution: this project is derived from the open-source `adrianhajdin/job_pilot` project. The original upstream repository is available at https://github.com/adrianhajdin/job_pilot. Keep this notice when publishing derivatives so the provenance of the work remains clear.
 
 ## Features
 
@@ -119,6 +118,4 @@ npm run lint     # Run ESLint
 
 The app can be deployed to Vercel or any Node-compatible hosting provider that supports Next.js. Configure the same environment variables in the hosting dashboard before deploying.
 
-## License And Provenance
 
-This repository is a derivative of `adrianhajdin/job_pilot`. Review the upstream repository before publishing or distributing this project to confirm license and attribution requirements. If you add a license to this repository, make sure it is compatible with the upstream project's terms.
